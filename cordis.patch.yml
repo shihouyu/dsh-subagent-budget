@@ -1,0 +1,14 @@
+# dsh-subagent-budget — registers the host plugin row for this bundle.
+- insert:
+    - id: subagent-budget
+      name: '@local/dsh-subagent-budget'
+      config:
+        enabled: true
+        # 0 disables the individual limit.
+        maxDurationMinutes: 60
+        maxTotalTokens: 0
+        maxSteps: 0
+        graceSeconds: 120
+        maxRotations: 5
+        tickSeconds: 15
+        maxHandoffChars: 8000

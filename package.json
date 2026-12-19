@@ -1,0 +1,29 @@
+{
+  "name": "@local/dsh-subagent-budget",
+  "version": "0.2.0",
+  "description": "Budget-limited subagent generations with automatic hand-off to a successor.",
+  "license": "MIT",
+  "author": "shihouyu",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shihouyu/dsh-subagent-budget.git"
+  },
+  "homepage": "https://github.com/shihouyu/dsh-subagent-budget#readme",
+  "bugs": {
+    "url": "https://github.com/shihouyu/dsh-subagent-budget/issues"
+  },
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "subagent", "budget", "handoff"],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
+  "engines": { "dsh": "^0.3.0-rc.4" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "inject": [] }
+  }
+}

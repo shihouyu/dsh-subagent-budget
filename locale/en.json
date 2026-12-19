@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Subagent budget & handoff",
+    "description": "Limits how much one local subagent may consume, asks it to hand off at the limit, and starts a successor subagent with that hand-off. Settings → Subagent budget edits thresholds and shows live monitored workers and recent events.",
+    "detail": "docs/DETAIL.md"
+  }
+}
